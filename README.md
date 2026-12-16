@@ -4,9 +4,7 @@
 неоновый дизайн и навигацию внутри страницы без JavaScript.
 
 ##  Опубликованная версия
-
-Проект: [https://AbyssW4lk3r.github.io/visitka/](https://github.com/AbyssW4lk3r/Visitka)
-Сайт: https://abyssw4lk3r.github.io/Visitka/
+https://abyssw4lk3r.github.io/Visitka/
 
 
 
