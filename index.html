@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Сайт-визитка Никиты Пономарева — десктоп и веб-разработчика.">
+  <title>Никита Пономарев — Десктоп и веб-разработчик</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="neon">
+
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">
+        <span class="logo-mark" aria-hidden="true">НП</span>
+        <span class="logo-text">Никита&nbsp;Пономарев</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Открыть меню">
+      <label for="nav-toggle" class="burger" aria-hidden="true"><span></span></label>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="#about">О себе</a></li>
+          <li><a href="#skills">Навыки</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <img src="images/avatar.jpg"
+             alt="Фотография Никиты Пономарева"
+             class="hero-avatar" width="200" height="200">
+        <div class="hero-text">
+          <p class="eyebrow">Десктоп и веб-разработчик · студент</p>
+          <h1 id="hero-title">Никита Пономарев</h1>
+          <p class="hero-tagline">
+            Разрабатываю десктопные приложения и моды на C#, веб-интерфейсы
+            на React и JavaScript, проектирую базы данных на MSSQL.
+          </p>
+          <div class="hero-actions">
+            <a href="#contacts" class="btn btn-primary">Связаться со мной</a>
+            <a href="#skills" class="btn btn-ghost">Мои навыки</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">О себе</p>
+          <h2 id="about-title">Немного обо мне</h2>
+        </header>
+        <div class="about-grid">
+          <p>
+            Меня зовут Никита, я на четвёртом курсе направления
+            «Информационные системы и программирование».
+          </p>
+          <p>
+            Разработкой увлёкся на втором курсе и с тех пор учусь
+            самостоятельно: придумываю проекты и довожу их до рабочего
+            результата.
+          </p>
+          <p>
+            В работе ценю аккуратность и скорость: слежу за качеством кода
+            и деталями интерфейса, чтобы проект выглядел достойно.
+          </p>
+          <p>
+            Помимо колледжа постоянно изучаю новые материалы. Цель на
+            ближайший год — стажировка или полноценная работа, чтобы получить
+            опыт и вырасти как программист.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Навыки</p>
+          <h2 id="skills-title">Что я умею</h2>
+        </header>
+
+        <ul class="skills-grid">
+          <li class="skill-card">
+            <span class="skill-icon" aria-hidden="true">🖥️</span>
+            <h3>Десктоп на C#</h3>
+            <p>Разработка приложений и модов: логика, интерфейс, сборка.</p>
+          </li>
+          <li class="skill-card">
+            <span class="skill-icon" aria-hidden="true">🗄️</span>
+            <h3>MSSQL</h3>
+            <p>Проектирование схем и написание запросов к базам данных.</p>
+          </li>
+          <li class="skill-card">
+            <span class="skill-icon" aria-hidden="true">⚛️</span>
+            <h3>React</h3>
+            <p>Компонентный подход, состояние, маршрутизация.</p>
+          </li>
+          <li class="skill-card">
+            <span class="skill-icon" aria-hidden="true">⚡</span>
+            <h3>JavaScript</h3>
+            <p>ES6+, работа с DOM, асинхронный код.</p>
+          </li>
+          <li class="skill-card">
+            <span class="skill-icon" aria-hidden="true">🔧</span>
+            <h3>Git &amp; GitHub</h3>
+            <p>Ветки, коммиты, публикация проектов через GitHub Pages.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contacts" class="section" aria-labelledby="contacts-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Контакты</p>
+          <h2 id="contacts-title">Давайте на связи</h2>
+        </header>
+
+        <ul class="contacts-grid">
+          <li class="contact-card">
+            <span class="contact-icon" aria-hidden="true">✉️</span>
+            <div>
+              <p class="contact-label">Email</p>
+              <a href="mailto:pn41967@gmail.com">pn41967@gmail.com</a>
+            </div>
+          </li>
+          <li class="contact-card">
+            <span class="contact-icon" aria-hidden="true">💻</span>
+            <div>
+              <p class="contact-label">GitHub</p>
+              <a href="https://github.com/AbyssW4lk3r" target="_blank" rel="noopener noreferrer">
+                github.com/AbyssW4lk3r
+              </a>
+            </div>
+          </li>
+          <li class="contact-card">
+            <span class="contact-icon" aria-hidden="true">✈️</span>
+            <div>
+              <p class="contact-label">Telegram</p>
+              <a href="https://t.me/Abyss_W4lk3r" target="_blank" rel="noopener noreferrer">
+                @Abyss_W4lk3r
+              </a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Никита Пономарев</p>
+      <p class="footer-note">Сделано с ♥ на HTML и CSS</p>
+    </div>
+  </footer>
+
+</body>
+</html>
