@@ -5,7 +5,7 @@
 
 ##  Опубликованная версия
 
-https://AbyssW4lk3r.github.io/visitka/
+[https://AbyssW4lk3r.github.io/visitka/](https://github.com/AbyssW4lk3r/Visitka)
 
 
 
